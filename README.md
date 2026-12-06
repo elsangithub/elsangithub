@@ -1,8 +1,11 @@
+<div align="center">
+
 # 👋 Hi, I'm Elsan | Halo, Saya Elsan
 
-📍 Bandung, Indonesia 🇮🇩
+**Linux Kernel & Embedded Armbian Developer** · Bandung, Indonesia 🇮🇩
 
-[![Telegram](https://img.shields.io/badge/Telegram-Harry__osborn1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Harry_osborn1)
+[![Telegram](https://img.shields.io/badge/Telegram-@Harry__osborn1-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Harry_osborn1)
+[![GitHub Followers](https://img.shields.io/github/followers/elsangithub?style=for-the-badge&logo=github&color=181717)](https://github.com/elsangithub?tab=followers)
 
 </div>
 
@@ -12,14 +15,14 @@
 
 ### 🔧 Projects
 
-I work on Linux DKMS Wi-Fi drivers for Amlogic-based boxes (FiberHome HG680-FJ, HG680-P, ZTE B860H, ZTE B860H V5) running Armbian.
+I build and maintain out-of-tree **Linux DKMS Wi-Fi drivers**, **Device Tree (DTB) fixes**, and **router management tools** for Amlogic-based TV boxes running Armbian.
 
-| Project | Description | Downloads |
-|---|---|---|
-| [**mt7663-driver**](https://github.com/elsangithub/mt7663-driver) | DKMS driver for MediaTek MT7663/MT7661 SDIO Wi-Fi. Linux 5.10, 6.12 & 6.18+ LTS on Amlogic G12A, with SMP IRQ affinity and RF calibration | [![Downloads](https://img.shields.io/github/downloads/elsangithub/mt7663-driver/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/mt7663-driver/releases) |
-| [**mt7668-driver**](https://github.com/elsangithub/mt7668-driver) | DKMS driver for MediaTek MT7668 SDIO Wi-Fi, with 802.11ac | [![Downloads](https://img.shields.io/github/downloads/elsangithub/mt7668-driver/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/mt7668-driver/releases) |
-| [**mt7663-router-webui**](https://github.com/elsangithub/mt7663-router-webui) | SoftAP hotspot & lightweight WSGI router web UI for MT7663/MT7668 on HG680-FJ | [![Downloads](https://img.shields.io/github/downloads/elsangithub/mt7663-router-webui/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/mt7663-router-webui/releases) |
-| [**Driver_rtl8189fs_for_HG680P_Wifion**](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion) | Realtek RTL8189FS/FTV SDIO Linux DKMS driver for HG680-P & ZTE B860H | [![Downloads](https://img.shields.io/github/downloads/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/releases) |
+| Project | Target Hardware | Description | Downloads |
+|---|---|---|---|
+| [**mt7663-driver**](https://github.com/elsangithub/mt7663-driver) | FiberHome HG680-FJ (`S905X2`) | DKMS driver for MediaTek MT7663/MT7661 SDIO Wi-Fi (Linux 5.10, 6.12 & 6.18+ LTS) with SMP IRQ affinity & RF calibration | [![Downloads](https://img.shields.io/github/downloads/elsangithub/mt7663-driver/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/mt7663-driver/releases) |
+| [**mt7668-driver**](https://github.com/elsangithub/mt7668-driver) | FiberHome HG680-FJ (`S905X2`) | DKMS driver for MediaTek MT7668 SDIO Wi-Fi with 802.11ac 2x2 MIMO support | [![Downloads](https://img.shields.io/github/downloads/elsangithub/mt7668-driver/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/mt7668-driver/releases) |
+| [**mt7663-router-webui**](https://github.com/elsangithub/mt7663-router-webui) | FiberHome HG680-FJ (`MT7663`/`MT7668`) | Turnkey SoftAP hotspot & lightweight WSGI router web UI | [![Downloads](https://img.shields.io/github/downloads/elsangithub/mt7663-router-webui/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/mt7663-router-webui/releases) |
+| [**Driver_rtl8189fs_for_HG680P_Wifion**](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion) | HG680-P & ZTE B860H V2 (`S905X`) | Realtek RTL8189FS/FTV SDIO Linux DKMS driver with SGI 400ns, IRQ/RPS tuning & custom DTB | [![Downloads](https://img.shields.io/github/downloads/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/releases) |
 
 ### 📫 Contact
 
@@ -32,14 +35,14 @@ Reach me on Telegram: [@Harry_osborn1](https://t.me/Harry_osborn1)
 
 ### 🔧 Proyek
 
-Saya mengerjakan driver Wi-Fi DKMS Linux untuk box berbasis Amlogic (FiberHome HG680-FJ, HG680-P, ZTE B860H, ZTE B860H V5) yang menjalankan Armbian.
+Saya mengembangkan dan memelihara **driver Wi-Fi DKMS Linux**, **perbaikan Device Tree (DTB)**, serta **alat manajemen router** untuk STB berbasis Amlogic yang menjalankan Armbian.
 
-| Proyek | Deskripsi | Unduhan |
-|---|---|---|
-| [**mt7663-driver**](https://github.com/elsangithub/mt7663-driver) | Driver DKMS untuk Wi-Fi SDIO MediaTek MT7663/MT7661. Linux 5.10, 6.12 & 6.18+ LTS di Amlogic G12A, dengan SMP IRQ affinity dan kalibrasi RF | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7663-driver/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7663-driver/releases) |
-| [**mt7668-driver**](https://github.com/elsangithub/mt7668-driver) | Driver DKMS untuk Wi-Fi SDIO MediaTek MT7668, dengan 802.11ac | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7668-driver/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7668-driver/releases) |
-| [**mt7663-router-webui**](https://github.com/elsangithub/mt7663-router-webui) | Hotspot SoftAP & Web UI router WSGI ringan untuk MT7663/MT7668 di HG680-FJ | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7663-router-webui/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7663-router-webui/releases) |
-| [**Driver_rtl8189fs_for_HG680P_Wifion**](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion) | Driver DKMS Linux SDIO Realtek RTL8189FS/FTV untuk HG680-P & ZTE B860H | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/releases) |
+| Proyek | Perangkat Target | Deskripsi | Unduhan |
+|---|---|---|---|
+| [**mt7663-driver**](https://github.com/elsangithub/mt7663-driver) | FiberHome HG680-FJ (`S905X2`) | Driver DKMS untuk Wi-Fi SDIO MediaTek MT7663/MT7661 (Linux 5.10, 6.12 & 6.18+ LTS) dengan SMP IRQ affinity & kalibrasi RF | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7663-driver/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7663-driver/releases) |
+| [**mt7668-driver**](https://github.com/elsangithub/mt7668-driver) | FiberHome HG680-FJ (`S905X2`) | Driver DKMS untuk Wi-Fi SDIO MediaTek MT7668 dengan dukungan 802.11ac 2x2 MIMO | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7668-driver/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7668-driver/releases) |
+| [**mt7663-router-webui**](https://github.com/elsangithub/mt7663-router-webui) | FiberHome HG680-FJ (`MT7663`/`MT7668`) | Hotspot SoftAP siap pakai & Web UI router WSGI ringan | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7663-router-webui/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7663-router-webui/releases) |
+| [**Driver_rtl8189fs_for_HG680P_Wifion**](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion) | HG680-P & ZTE B860H V2 (`S905X`) | Driver DKMS Linux SDIO Realtek RTL8189FS/FTV dengan SGI 400ns, tuning IRQ/RPS & DTB khusus | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/releases) |
 
 ### 📫 Kontak
 
@@ -51,16 +54,22 @@ Hubungi saya lewat Telegram: [@Harry_osborn1](https://t.me/Harry_osborn1)
 
 ## 🧰 Tech Stack | Teknologi
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Armbian](https://img.shields.io/badge/Armbian-D9531E?style=flat-square&logo=armbian&logoColor=white)
+<div align="center">
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Armbian](https://img.shields.io/badge/Armbian-D9531E?style=for-the-badge&logo=armbian&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Device Tree](https://img.shields.io/badge/Device_Tree-2F4F4F?style=for-the-badge&logo=linux&logoColor=white)
+
+</div>
 
 ## 📊 GitHub Stats | Statistik GitHub
 
 <div align="center">
 
-![Stats](https://github-stats-extended.vercel.app/api?username=elsangithub&show_icons=true&theme=github_dark&hide_border=true)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=elsangithub&layout=compact&theme=github_dark&hide_border=true)
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=elsangithub&show_icons=true&theme=github_dark&hide_border=true" alt="Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=elsangithub&layout=compact&theme=github_dark&hide_border=true" alt="Top Langs" />
 
 </div>

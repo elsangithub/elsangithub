@@ -1,8 +1,12 @@
 <div align="center">
 
-# 👋 Hi, I'm Elsan | Halo, Saya Elsan
+# 👋 Hi, I'm Elsan
 
 **Linux Kernel & Embedded Armbian Developer** · Bandung, Indonesia 🇮🇩
+
+🇬🇧 **English** | [🇮🇩 Bahasa Indonesia](README.id.md)
+
+<br>
 
 [![GitHub Followers](https://img.shields.io/github/followers/elsangithub?style=for-the-badge&logo=github&color=181717)](https://github.com/elsangithub?tab=followers)
 
@@ -10,9 +14,7 @@
 
 ---
 
-## 🇬🇧 English
-
-### 🔧 Projects
+## 🔧 Projects
 
 I build and maintain out-of-tree **Linux DKMS Wi-Fi drivers**, **Device Tree (DTB) fixes**, and **router management tools** for Amlogic-based TV boxes running Armbian.
 
@@ -24,28 +26,7 @@ I build and maintain out-of-tree **Linux DKMS Wi-Fi drivers**, **Device Tree (DT
 | [**Driver_rtl8189fs_for_HG680P_Wifion**](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion) | HG680-P & ZTE B860H V2 (`S905X`) | Realtek RTL8189FS/FTV SDIO Linux DKMS driver with SGI 400ns, IRQ/RPS tuning & custom DTB | [![Downloads](https://img.shields.io/github/downloads/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/total?style=flat-square&label=downloads&color=blue)](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/releases) |
 | [**wlan-dkms-selfheal**](https://github.com/elsangithub/wlan-dkms-selfheal) | Armbian Ophub (`MT7663`/`MT7668`, `RTL8189FS` & other DKMS drivers) | Offline DKMS auto-rebuild systemd service on first boot after kernel updates (with `modpost` self-heal & failure marker) | ![Script](https://img.shields.io/badge/type-script-lightgrey?style=flat-square) |
 
-<details>
-<summary><b>🇮🇩 Klik di sini untuk Bahasa Indonesia</b></summary>
-
-<br>
-
-### 🔧 Proyek
-
-Saya mengembangkan dan memelihara **driver Wi-Fi DKMS Linux**, **perbaikan Device Tree (DTB)**, serta **alat manajemen router** untuk STB berbasis Amlogic yang menjalankan Armbian.
-
-| Proyek | Perangkat Target | Deskripsi | Unduhan |
-|---|---|---|---|
-| [**mt7663-driver**](https://github.com/elsangithub/mt7663-driver) | FiberHome HG680-FJ (`S905X2`) | Driver DKMS untuk Wi-Fi SDIO MediaTek MT7663/MT7661 (Linux 5.10, 6.12 & 6.18+ LTS) dengan SMP IRQ affinity & kalibrasi RF | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7663-driver/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7663-driver/releases) |
-| [**mt7668-driver**](https://github.com/elsangithub/mt7668-driver) | HG680-FJ & ZTE B860H V5 (`S905X2`) | Driver DKMS untuk Wi-Fi SDIO MediaTek MT7668 dengan dukungan 802.11ac 2x2 MIMO | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7668-driver/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7668-driver/releases) |
-| [**mt7663-router-webui**](https://github.com/elsangithub/mt7663-router-webui) | FiberHome HG680-FJ (`MT7663`/`MT7668`) | Hotspot SoftAP siap pakai & Web UI router WSGI ringan | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/mt7663-router-webui/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/mt7663-router-webui/releases) |
-| [**Driver_rtl8189fs_for_HG680P_Wifion**](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion) | HG680-P & ZTE B860H V2 (`S905X`) | Driver DKMS Linux SDIO Realtek RTL8189FS/FTV dengan SGI 400ns, tuning IRQ/RPS & DTB khusus | [![Unduhan](https://img.shields.io/github/downloads/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/total?style=flat-square&label=unduhan&color=blue)](https://github.com/elsangithub/Driver_rtl8189fs_for_HG680P_Wifion/releases) |
-| [**wlan-dkms-selfheal**](https://github.com/elsangithub/wlan-dkms-selfheal) | Armbian Ophub (`MT7663`/`MT7668`, `RTL8189FS` & driver DKMS lainnya) | Service systemd untuk rebuild DKMS otomatis secara offline di boot pertama setelah ganti kernel (dengan self-heal `modpost` & failure marker) | ![Skrip](https://img.shields.io/badge/tipe-skrip-lightgrey?style=flat-square) |
-
-</details>
-
----
-
-## 🧰 Tech Stack | Teknologi
+## 🧰 Tech Stack
 
 <div align="center">
 
@@ -58,7 +39,7 @@ Saya mengembangkan dan memelihara **driver Wi-Fi DKMS Linux**, **perbaikan Devic
 
 </div>
 
-## 📊 GitHub Stats | Statistik GitHub
+## 📊 GitHub Stats
 
 <div align="center">
 
